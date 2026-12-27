@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#d71920">
+<title>Aarush Editing 0</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="#home"><span class="logo">A0</span><span>Aarush Editing 0<small>EDIT • CREATE • INSPIRE</small></span></a>
+  <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a><a href="#capcut">CapCut Templates</a>
+    <a href="#photo">AI Photo Prompts</a><a href="#video">AI Video Prompts</a>
+    <a href="#admin">Admin</a>
+  </nav>
+</header>
+<main>
+<section id="home" class="hero">
+  <div class="hero-copy"><span class="eyebrow">WELCOME TO AARUSH EDITING 0</span>
+    <h1>Make Every Edit<br><em>Look Amazing.</em></h1>
+    <p>Trending CapCut templates, creative AI photo prompts and AI video prompts — all in one place.</p>
+    <div class="actions"><a class="btn red" href="#capcut">Explore Templates</a><a class="btn outline" href="#photo">Explore Prompts</a></div>
+  </div>
+  <div class="hero-art"><div class="art-card"><span>CREATIVE</span><b>YOUR<br>IDEAS.<br>YOUR STYLE.</b><small>AARUSH EDITING 0</small></div></div>
+</section>
+<section class="intro"><span class="eyebrow">BROWSE COLLECTIONS</span><h2>Choose Your Category</h2><p>Har collection ka apna alag section hai.</p></section>
+<div class="category-grid">
+  <a class="category" href="#capcut"><span>🎬</span><b>CapCut Templates</b><small>Ready-to-use video templates</small></a>
+  <a class="category" href="#photo"><span>📸</span><b>AI Photo Prompts</b><small>Prompts for creative photos</small></a>
+  <a class="category" href="#video"><span>🎥</span><b>AI Video Prompts</b><small>Prompts for AI video creation</small></a>
+</div>
+<section id="capcut" class="content-section">
+  <div class="section-head"><div><span class="eyebrow">COLLECTION 01</span><h2>CapCut Templates</h2><p>Template चुनें और CapCut लिंक खोलें।</p></div></div>
+  <div id="capcutList" class="item-grid"></div>
+</section>
+<section id="photo" class="content-section">
+  <div class="section-head"><div><span class="eyebrow">COLLECTION 02</span><h2>AI Photo Prompts</h2><p>Prompt कॉपी करके अपने AI photo tool में इस्तेमाल करें।</p></div></div>
+  <div id="photoList" class="item-grid"></div>
+</section>
+<section id="video" class="content-section">
+  <div class="section-head"><div><span class="eyebrow">COLLECTION 03</span><h2>AI Video Prompts</h2><p>Prompt कॉपी करके अपने AI video tool में इस्तेमाल करें।</p></div></div>
+  <div id="videoList" class="item-grid"></div>
+</section>
+<section id="admin" class="content-section admin">
+  <div class="section-head"><div><span class="eyebrow">CONTENT MANAGER</span><h2>Admin Panel</h2><p>यह शुरुआती डेमो मैनेजर है।</p></div></div>
+  <div class="notice">ध्यान दें: अभी जो आइटम आप यहाँ जोड़ेंगे, वे केवल इसी ब्राउज़र में सेव होंगे। सभी visitors को दिखाने के लिए बाद में Firebase/database जोड़ना होगा। यह सुरक्षित production admin login नहीं है।</div>
+  <form id="addForm">
+    <label>किस फोल्डर में जोड़ना है?
+      <select id="category"><option value="capcut">CapCut Templates</option><option value="photo">AI Photo Prompts</option><option value="video">AI Video Prompts</option></select>
+    </label>
+    <label>नाम / Title<input id="itemTitle" required maxlength="90" placeholder="जैसे: Trending Slow Motion Template"></label>
+    <label>फोटो का URL (वैकल्पिक)<input id="itemImage" type="url" placeholder="https://..."></label>
+    <label>CapCut लिंक (CapCut के लिए) / Prompt (AI के लिए)<textarea id="itemBody" required rows="4" placeholder="यहाँ लिंक या पूरा prompt डालें"></textarea></label>
+    <button class="btn red" type="submit">+ Add to Website</button>
+  </form>
+  <h3>आपके जोड़े हुए आइटम</h3><div id="adminItems"></div>
+</section>
+</main>
+<footer><b>Aarush Editing 0</b><span>Creative resources in one place.</span></footer>
+<div id="toast" role="status"></div>
+<script src="js/app.js"></script>
+</body></html>
